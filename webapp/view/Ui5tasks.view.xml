@@ -1,0 +1,15 @@
+<mvc:View controllerName="com.varun.project4.project4.controller.Ui5tasks"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <VBox id="_IDGenVBox">
+                <Text id="_IDGenText1" text="varun" />
+            
+                <Text id="_IDGenText2" text="CSE" class="sapUiSmallMarginTop" />
+            
+                <Text id="_IDGenText3" text="I am SAP UI5 developer and now we are developing and learning about ui5controls" wrapping="true" class="sapUiSmallMarginTop"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
